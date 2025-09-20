@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1755388568355,
+      "tag": "0000_condemned_doctor_faustus",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1756056434621,
+      "tag": "0001_happy_fantastic_four",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1756341366583,
+      "tag": "0002_lucky_ben_grimm",
+      "breakpoints": true
+    }
+  ]
+}
